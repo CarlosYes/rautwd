@@ -1,0 +1,148 @@
+ <!DOCTYPE html>
+<html lang=pt-PT>
+<head>
+<title>Radio Amigos Unidos</title>
+<meta name="description" content="RAU" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv=X-UA-Compatible content="IE=Edge"/>
+<meta property="og:title" content="RAU Player" />
+<meta property="og:description" content="RAU" />
+<link rel="icon" type="image/png" href="https://i.imgur.com/nNh98kV.png" sizes="48x48" />
+<link rel="icon" type="image/png" href="https://i.imgur.com/nNh98kV.png" sizes="96x96" />
+<link rel="icon" type="image/png" href="https://i.imgur.com/nNh98kV.png" sizes="144x144" />
+<link rel="icon" type="image/png" href="https://i.imgur.com/nNh98kV.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://i.imgur.com/nNh98kV.png" sizes="180x180"/>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="wizardsofcodepen" class="wiztext">Rádio Dos Amigos Unidos</div>
+<!-- partial:index.partial.html -->
+<div class="scenary">
+  <div class="horizon">
+    <div class="sun"></div>
+    <div class="moon"></div>
+  </div>
+  <div class="surface">
+    <div class="surface-overlay"></div>
+    <div class="surface-lines"></div>
+  </div>
+</div>
+<img class="animated fadeIn dorothystanding bt-menu-trigger-out" src="https://xatimg.com/image/jboxZxM5dahQ.gif" width="242" height="392" alt="Dorothy"/></a>
+<main>
+		<img name="slider" width="300" height="400">
+	</main>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+   
+  var amount = 60;
+  var body = document.querySelector('body');
+  var i = 0;
+  
+  while (i < amount) {
+    var node = document.createElement("i");
+    var posX = Math.floor(Math.random() * window.innerWidth);
+    var posY = Math.floor(Math.random() * window.innerHeight);
+    var rotation = Math.random() * 180;
+    var delay = Math.random() * 20;
+    var scale = Math.random() * 0.2;
+    node.style.left = posX+'px';
+    node.style.top = posY+'px';
+    node.style.transform = 'rotate('+rotation+'deg) scale('+scale+')';
+    node.style.animationDelay = delay+'s';
+    body.appendChild(node);
+    i++;
+  }
+  
+});
+</script>
+<script>
+var i = 0;
+var images = [];
+var time = 8000;
+
+images[0] = 'https://xatimg.com/image/G9aZLhJTghaK.png?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=676&q=80'; alt="first"
+images[1] = 'https://xatimg.com/image/NVlH1z0f4nKF.jpg?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=661&q=80'; alt="nanito"
+images[2] = 'https://xatimg.com/image/8LbH5lPmEH1s.jpg?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=675&q=80'; alt="lydia"
+images[3] = 'https://xatimg.com/image/iGyY0rOtGkKN.jpg?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=623&q=80'; alt="filó"
+images[4] = 'https://xatimg.com/image/DqIJkxRepz8m.jpg?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=636&q=80'; alt="santos"
+images[5] = 'https://xatimg.com/image/qktmURudMDfz.jpg?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=683&q=80'; alt="marga"
+images[6] = 'https://xatimg.com/image/F0kPR63gfr4i.jpg?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=700&q=80'; alt="dja"
+images[7] = 'https://xatimg.com/image/8FB3ueoHs4rB.jpg?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=675&q=80'; alt="pedro"
+images[8] = 'https://xatimg.com/image/P9grH9FaUtNZ.jpg?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=676&q=80'; alt="emi"
+images[9] = 'https://xatimg.com/image/ULJ11YVg3HZt.jpg?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=661&q=80'; alt="lobo"
+images[10] = 'https://xatimg.com/image/CNK9BHZD4JiB.jpg?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=623&q=80'; alt="adelaide"
+images[11] = 'https://xatimg.com/image/wBEFTfX7wrKm.jpg?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=636&q=80'; alt="maroto"
+images[12] = 'https://xatimg.com/image/L79hOX8jXqYV.jpg?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=700&q=80'; alt="roger"
+images[13] = 'https://xatimg.com/image/16w2ge7ybIV5.jpg?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=636&q=80'; alt="jow"
+images[14] = 'https://xatimg.com/image/V0kyQhtqKG1p.jpg?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=683&q=80'; alt="josé rodrigues"
+images[15] = 'https://xatimg.com/image/5FI24YJqIDNM.jpg?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=700&q=80'; alt="gi"
+images[16] = 'https://xatimg.com/image/ZTIKFaXsSdJs.jpg?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=676&q=80'; alt="zeca"
+images[17] = 'https://xatimg.com/image/vwrwZesYUSJe.gif?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=636&q=80'; alt="boneca"
+images[18] = 'https://xatimg.com/image/imvSUJEnnkY4.jpg?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=700&q=80'; alt="carlos"
+images[19] = 'https://xatimg.com/image/5oD6mKpJ191f.gif?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=636&q=80'; alt="gif"
+
+function changeSlide() {
+  document.slider.src = images[i];
+  if (i < images.length - 1){
+    i++;
+  } else {
+    i = 0;
+  }
+  setTimeout("changeSlide()", time);
+}
+
+window.onload = changeSlide;
+</script>
+<script>
+
+    var message = "©arlos Copyright";
+
+    function clickIE4() {
+        if (event.button == 2) {
+            alert(message);
+            return false;
+        }
+    }
+
+    function clickNS4(e) {
+        if (document.layers || document.getElementById && !document.all) {
+            if (e.which == 2 || e.which == 3) {
+                alert(message);
+                return false;
+            }
+        }
+    }
+
+    if (document.layers) {
+        document.captureEvents(Event.MOUSEDOWN);
+        document.onmousedown = clickNS4;
+    } else if (document.all && !document.getElementById) {
+        document.onmousedown = clickIE4;
+    }
+
+    document.oncontextmenu = new Function("alert(message);return false")
+</script>
+<script>
+
+    function disableselect(e) {
+        return false
+    }
+    function reEnable() {
+        return true
+    }
+    document.onselectstart = new Function("return false")
+    if (window.sidebar) {
+        document.onmousedown = disableselect
+        document.onclick = reEnable
+    }
+</script>
+<script>
+        window.oncontextmenu = function () {
+            console.log("Right Click Disabled");
+            return false;
+        }
+    </script>
+  
+</body>
+</html>
